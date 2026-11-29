@@ -1,9 +1,10 @@
 {
-  "at": "2026-11-29T02:55:25.292Z",
-  "ok": true,
+  "at": "2026-11-29T06:34:27.373Z",
+  "ok": false,
   "sent": 200,
   "inserted": 0,
   "skipped": 0,
-  "rejected": 200,
-  "clients": 22
+  "rejected": 0,
+  "clients": 22,
+  "error": "The operation was aborted due to timeout"
 }
