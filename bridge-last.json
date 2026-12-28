@@ -1,9 +1,9 @@
 {
-  "at": "2026-12-28T04:04:55.743Z",
+  "at": "2026-12-28T05:17:56.320Z",
   "ok": true,
-  "sent": 0,
+  "sent": 253,
   "inserted": 0,
   "skipped": 0,
-  "rejected": 0,
-  "clients": 0
+  "rejected": 253,
+  "clients": 28
 }
